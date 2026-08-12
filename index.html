@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="A modern storefront concept for the Old Soren electric café racer.">
+  <title>Old Soren | Electric Café Racer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;500;600;700&family=Special+Elite&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <a class="wordmark" href="#top" aria-label="Old Soren home">
+      <strong>OLD SOREN</strong>
+      <span>MOTORCYCLE CO.</span>
+    </a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
+      <span></span><span></span>
+    </button>
+    <nav id="primary-nav" aria-label="Primary navigation">
+      <a href="#machine">The machine</a>
+      <a href="#studio">Color studio</a>
+      <a href="#ownership">Ownership</a>
+      <a class="nav-action" href="mailto:team@oldsorenmotorcycleco.com?subject=Old%20Soren%20Cafe%20Racer%20reservation">Reserve a build</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-media" role="img" aria-label="Old Soren electric café racer on a California pier"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-copy">
+        <p class="eyebrow">Built in Los Angeles · Fully electric</p>
+        <h1 id="hero-title">Old Soren<br><span>Café Racer</span></h1>
+        <p>Vintage lines. Quiet torque. A city motorcycle built for riders who refuse to choose between character and electric simplicity.</p>
+        <div class="hero-actions">
+          <a class="button button-red" href="#studio">Build your look <span aria-hidden="true">↓</span></a>
+          <a class="text-action" href="#machine">Meet the machine</a>
+        </div>
+      </div>
+      <div class="hero-price">
+        <span>Current price</span>
+        <strong>$7,999</strong>
+        <small>Next small batch: late August 2026*</small>
+      </div>
+    </section>
+
+    <section class="quick-specs" aria-label="Motorcycle highlights">
+      <div><span>Range</span><strong>Up to 90 miles*</strong></div>
+      <div><span>Ride modes</span><strong>15 / 45 / 65 mph*</strong></div>
+      <div><span>Battery</span><strong>72V · 60Ah · Removable</strong></div>
+      <div><span>Charge</span><strong>4 hours to 80%*</strong></div>
+    </section>
+
+    <section class="machine section" id="machine" aria-labelledby="machine-title">
+      <div class="machine-heading">
+        <p class="eyebrow dark">The machine</p>
+        <h2 id="machine-title">Looks backward.<br>Moves forward.</h2>
+        <p>Inspired by the proportions of lightweight 1970s motorcycles, rebuilt around a removable battery and hub motor for modern city riding.</p>
+      </div>
+      <div class="machine-visual">
+        <img src="assets/black-brown.webp" alt="Black Old Soren café racer with brown seat">
+        <span class="callout callout-one"><b>01</b> Removable 72V battery</span>
+        <span class="callout callout-two"><b>02</b> Hydraulic disc brakes</span>
+        <span class="callout callout-three"><b>03</b> 6,000W hub motor</span>
+      </div>
+      <div class="machine-details">
+        <article><span>Throttle and go</span><p>Keyless start, no clutch, and instant electric response make the ride approachable without sanding away its motorcycle character.</p></article>
+        <article><span>Charge where you live</span><p>The removable battery can be charged in or out of the motorcycle from a standard 120V outlet using the supplied charger.</p></article>
+        <article><span>Crafted to be seen</span><p>Steel frame, 18-inch wheels, vintage-width tires, LED lighting, and a stripped-back silhouette built around the café-racer idea.</p></article>
+      </div>
+    </section>
+
+    <section class="studio" id="studio" aria-labelledby="studio-title">
+      <div class="studio-copy">
+        <p class="eyebrow">Color studio</p>
+        <h2 id="studio-title">Make it yours.</h2>
+        <p>Choose a tank and seat combination. Availability is batch-dependent, so the Old Soren team confirms the final configuration directly.</p>
+        <div class="swatches" role="group" aria-label="Motorcycle color">
+          <button class="swatch active" type="button" data-bike="black-brown" aria-pressed="true">
+            <i style="--tank:#171719;--seat:#6b3824"></i><span>Black / Brown</span>
+          </button>
+          <button class="swatch" type="button" data-bike="black-black" aria-pressed="false">
+            <i style="--tank:#171719;--seat:#171719"></i><span>Black / Black</span>
+          </button>
+          <button class="swatch" type="button" data-bike="olive-brown" aria-pressed="false">
+            <i style="--tank:#51533d;--seat:#6b3824"></i><span>Olive / Brown</span>
+          </button>
+          <button class="swatch" type="button" data-bike="olive-black" aria-pressed="false">
+            <i style="--tank:#51533d;--seat:#171719"></i><span>Olive / Black</span>
+          </button>
+          <button class="swatch" type="button" data-bike="white-brown" aria-pressed="false">
+            <i style="--tank:#deddd5;--seat:#6b3824"></i><span>White / Brown</span>
+          </button>
+          <button class="swatch" type="button" data-bike="white-black" aria-pressed="false">
+            <i style="--tank:#deddd5;--seat:#171719"></i><span>White / Black</span>
+          </button>
+        </div>
+        <a class="button button-black" href="mailto:team@oldsorenmotorcycleco.com?subject=Old%20Soren%20Cafe%20Racer%20configuration">Ask about this build</a>
+      </div>
+      <div class="studio-bike">
+        <span class="batch-label">Small batch · Los Angeles</span>
+        <img id="studio-bike" src="assets/black-brown.webp" alt="Black Old Soren café racer with brown seat">
+        <span class="selected-label" id="selected-label">Black tank · Brown seat</span>
+      </div>
+    </section>
+
+    <section class="ownership section" id="ownership" aria-labelledby="ownership-title">
+      <div class="ownership-intro">
+        <p class="eyebrow dark">Before you reserve</p>
+        <h2 id="ownership-title">The honest answers.</h2>
+        <p>Old Soren sits between familiar categories. Clear expectations make the first ride better.</p>
+      </div>
+      <div class="answer-grid">
+        <details open>
+          <summary>Where can I ride it?</summary>
+          <p>The bike has three published modes: 15 mph moped mode and 45/65 mph modes designated for off-road use. Registration and licensing depend on your state. Confirm your local rules before purchasing.</p>
+        </details>
+        <details>
+          <summary>What comes with the bike?</summary>
+          <p>Old Soren states that each bike includes a VIN and MCO documentation. The team arranges local pickup, delivery, or LTL freight when your bike is ready.</p>
+        </details>
+        <details>
+          <summary>How does charging work?</summary>
+          <p>The published 72V 60Ah battery is removable and can charge in or out of the motorcycle. Old Soren lists roughly four hours to 80%, while a full charge may take five to eight hours.</p>
+        </details>
+        <details>
+          <summary>What is covered?</summary>
+          <p>The public specifications list a one-year manufacturer warranty on the hub motor and battery, plus 60 days on non-powertrain components. Confirm current terms with the team.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="origin">
+      <div class="origin-image" role="img" aria-label="Old Soren rider beside an electric café racer"></div>
+      <div class="origin-copy">
+        <p class="eyebrow">The name behind the tank</p>
+        <blockquote>“Old Soren is a tribute to my great-great-grandfather, Soren, who led my family from Denmark to America in the late 1800s.”</blockquote>
+        <p>Founder Kenny Sanders named the company for a family legacy of resilience and entrepreneurship, then built the electric café racer he could not find anywhere else.</p>
+        <a class="text-action light" href="https://oldsorenmotorcycleco.com/pages/about" target="_blank" rel="noreferrer">Read the official story <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="reserve">
+      <p class="eyebrow dark">Next batch</p>
+      <h2>Ride the<br>uncommon route.</h2>
+      <p>Old Soren lists its next small batch for late August 2026. Email the team to confirm availability, configuration, shipping, and reservation terms.</p>
+      <a class="button button-black" href="mailto:team@oldsorenmotorcycleco.com?subject=Old%20Soren%20Cafe%20Racer%20reservation">Talk to the team</a>
+    </section>
+  </main>
+
+  <footer>
+    <a class="wordmark footer-mark" href="#top"><strong>OLD SOREN</strong><span>MOTORCYCLE CO.</span></a>
+    <p>Unofficial concept mockup using public Old Soren content. Not affiliated with Old Soren Motorcycle Co.</p>
+    <a href="https://oldsorenmotorcycleco.com/" target="_blank" rel="noreferrer">Official website ↗</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
